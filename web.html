@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Event Registration</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+  body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .container {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+    width: 320px;
+    text-align: center;
+    color: white;
+    animation: fadeIn 1s ease-in-out;
+  }
+
+  h1 {
+    margin-bottom: 25px;
+    font-weight: 600;
+  }
+
+  .input-group {
+    position: relative;
+    margin: 20px 0;
+  }
+
+  input {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    outline: none;
+    font-size: 14px;
+    background: rgba(255,255,255,0.2);
+    color: white;
+  }
+
+  input::placeholder {
+    color: #ddd;
+  }
+
+  button {
+    margin-top: 15px;
+    background: linear-gradient(135deg, #00c6ff, #0072ff);
+    color: white;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+    font-weight: bold;
+  }
+
+  button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  }
+
+  #message {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #00ffae;
+  }
+
+  @keyframes fadeIn {
+    from {opacity: 0; transform: translateY(30px);}
+    to {opacity: 1; transform: translateY(0);}
+  }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <h1>🎯 Event Registration</h1>
+
+  <form onsubmit="handleSubmit(event)">
+    <div class="input-group">
+      <input type="text" placeholder="Enter your name" required>
+    </div>
+
+    <div class="input-group">
+      <input type="email" placeholder="Enter your email" required>
+    </div>
+
+    <button type="submit">Register Now 🚀</button>
+  </form>
+
+  <p id="message"></p>
+</div>
+
+<script>
+function handleSubmit(e) {
+  e.preventDefault();
+  document.getElementById("message").innerText =
+    "✅ Successfully Registered!";
+}
+</script>
+
+</body>
+</html>ś
